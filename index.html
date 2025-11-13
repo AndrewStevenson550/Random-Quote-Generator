@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .title{
+            text-align: center;
+
+        }
+
+        body{
+            background-color: greenyellow;
+        }
+
+        #header{
+            text-align: center;
+        }
+        #button{
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+
+    <h1 class="title">Random Qoute Generator</h1>
+    <br>
+    <br><br><br><br>
+    <h3 id="header">Qoute here</h3>
+    <br><br><br>
+    <button id="button">Find Qoute</button>
+    <script>
+        const header = document.getElementById("header");
+        const button = document.getElementById("button");
+        const qoutes = [
+            "qoute 1",
+            "qoute 2",
+            "qoute 3",
+            "qoute 4",
+            "qoute 5",
+            "qoute 6",
+            "qoute 7",
+            "qoute 8",
+            "qoute 9",
+            "qoute 10"
+        ]
+        
+
+        function button_clicked(){
+            const r_qe = Math.floor(Math.random() * qoutes.length);
+            const random_qoute = qoutes[r_qe]
+            header.innerHTML = random_qoute;
+            console.log(random_qoute)
+        }
+
+        button.addEventListener("click", button_clicked)
+        
+
+
+    </script>
+
+
+
+
+
+
+
+</body>
+</html>
